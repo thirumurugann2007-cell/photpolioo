@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Thiru Murugan | Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Professional Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background: linear-gradient(120deg, #0f2027, #203a43, #2c5364);
+            color: #ffffff;
+            scroll-behavior: smooth;
+        }
+
+        header {
+            text-align: center;
+            padding: 80px 20px;
+        }
+
+        header h1 {
+            font-size: 48px;
+            font-weight: 700;
+            letter-spacing: 2px;
+        }
+
+        header p {
+            font-size: 20px;
+            font-weight: 300;
+            margin-top: 15px;
+            opacity: 0.9;
+        }
+
+        nav {
+            text-align: center;
+            padding: 18px;
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(8px);
+            position: sticky;
+            top: 0;
+        }
+
+        nav a {
+            color: #ffffff;
+            text-decoration: none;
+            margin: 0 20px;
+            font-weight: 500;
+            transition: 0.3s;
+            position: relative;
+        }
+
+        nav a::after {
+            content: "";
+            width: 0%;
+            height: 2px;
+            background: #00c6ff;
+            position: absolute;
+            left: 0;
+            bottom: -5px;
+            transition: 0.3s;
+        }
+
+        nav a:hover::after {
+            width: 100%;
+        }
+
+        section {
+            padding: 70px 12%;
+        }
+
+        .section-title {
+            font-size: 32px;
+            margin-bottom: 30px;
+            font-weight: 600;
+            color: #00c6ff;
+        }
+
+        .about p {
+            font-size: 18px;
+            line-height: 1.8;
+            max-width: 800px;
+        }
+
+        .skills ul {
+            list-style: none;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .skills li {
+            background: rgba(255, 255, 255, 0.08);
+            padding: 12px 25px;
+            border-radius: 30px;
+            transition: 0.3s;
+            font-weight: 500;
+        }
+
+        .skills li:hover {
+            background: #00c6ff;
+            color: #000;
+            transform: scale(1.05);
+        }
+
+        .projects {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        .project-card {
+            background: rgba(255, 255, 255, 0.08);
+            padding: 25px;
+            border-radius: 15px;
+            backdrop-filter: blur(10px);
+            transition: 0.3s;
+        }
+
+        .project-card h3 {
+            margin-bottom: 10px;
+            color: #00c6ff;
+        }
+
+        .project-card p {
+            font-size: 15px;
+            line-height: 1.6;
+            opacity: 0.9;
+        }
+
+        .project-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 10px 25px rgba(0, 198, 255, 0.3);
+        }
+
+        #contact p {
+            font-size: 17px;
+            margin-bottom: 8px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            background: rgba(0, 0, 0, 0.4);
+            margin-top: 50px;
+            font-size: 14px;
+            letter-spacing: 1px;
+        }
+
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 34px;
+            }
+
+            section {
+                padding: 50px 8%;
+            }
+        }
+    </style>
+
+    <head>
+        <style>
+            .progress-container {
+                width: 100%;
+                background-color: #ddd;
+                border-radius: 20px;
+            }
+
+            .progress-bar {
+                width: 60%;
+                height: 25px;
+                background-color: green;
+                text-align: center;
+                line-height: 25px;
+                color: white;
+                border-radius: 20px;
+            }
+        </style>
+    </head>
+
+<body>
+
+    <h2>Loading...</h2>
+
+    <div class="progress-container">
+        <div class="progress-bar">60%</div>
+    </div>
+
+</body>
+
+</html>
+
+
+
+</head>
+
+<body>
+
+    <header>
+        <h1>Thiru Murugan</h1>
+        <p>BCA Student | Frontend Developer</p>
+    </header>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <section id="about" class="about">
+        <h2 class="section-title">About Me</h2>
+        <p>
+            I am Thiru Murugan, a dedicated BCA student with strong passion for web development and software
+            technologies.
+            I specialize in creating clean, responsive, and user-friendly interfaces using modern frontend tools.
+            I aim to build impactful digital experiences and grow as a professional full-stack developer.
+        </p>
+    </section>
+
+    <section id="skills" class="skills">
+        <h2 class="section-title">Skills</h2>
+        <ul>
+            <li>HTML5</li>
+            <li>CSS3</li>
+            <li>JavaScript</li>
+            <li>Bootstrap</li>
+            <li>Java</li>
+            <li>MySQL</li>
+            <li>Git & GitHub</li>
+        </ul>
+    </section>
+
+    <section id="projects">
+        <h2 class="section-title">Projects</h2>
+        <div class="projects">
+
+            <div class="project-card">
+                <h3>Student Management System</h3>
+                <p>Developed a responsive web application to manage student records with structured database
+                    integration.</p>
+            </div>
+
+            <div class="project-card">
+                <h3>Online Movie Ticket Booking</h3>
+                <p>Designed an interactive and mobile-friendly booking interface with clean UI components.</p>
+            </div>
+
+            <div class="project-card">
+                <h3>Personal Blog Website</h3>
+                <p>Built a modern blog layout focusing on readability, typography, and responsive design.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2 class="section-title">Contact</h2>
+        <p>Email: thirumurugan@email.com</p>
+        <p>Phone: +91 XXXXXXXXXX</p>
+    </section>
+
+    <footer>
+        © 2026 Thiru Murugan | Designed with Professional Frontend Styling
+    </footer>
+
+</body>
+
+</html>
